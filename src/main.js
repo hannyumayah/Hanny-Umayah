@@ -4,6 +4,13 @@ import { createApp } from 'vue'
 
 import App from '@/App.vue'
 
-const app = createApp(App)
+import router from '@/router'
+import pinia from '@/stores'
 
-app.mount('#app')
+createApp(App)
+
+  .use(router)
+  .use(pinia)
+
+  .mount('#app')
+
